@@ -2,12 +2,14 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Lode's Computer Graphics Tutorial](http://lodev.org/cgtutor/)
 
+![EN](http://i.imgur.com/kpwWPE7.png) [Convertisseur image en .XPM](http://www.online-utility.org/image_converter.jsp?outputType=XPM)
+
 #MiniLibX
 ![EN](http://i.imgur.com/kpwWPE7.png) [Xlib Manual](https://tronche.com/gui/x/xlib/)
 
 ![FR](http://i.imgur.com/4TTM4o6.png) [Manuel MiniLibX (Thomas Tissot Dupont)](http://thomas.tissotdupont.free.fr/MinilibX%20Manual/)
 
-![FR](http://i.imgur.com/4TTM4o6.png) [Convertisseur image en .XPM](http://www.online-utility.org/image_converter.jsp?outputType=XPM)
+
 
 [Numero touche clavier](http://i.imgur.com/GemkLxV.jpg)
 
