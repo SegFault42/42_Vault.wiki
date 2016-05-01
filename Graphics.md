@@ -5,11 +5,9 @@
 
 ![FR](http://i.imgur.com/4TTM4o6.png) [Manuel MiniLibX (Thomas Tissot Dupont)](http://thomas.tissotdupont.free.fr/MinilibX%20Manual/)
 
-[Numero touche clavier](http://i.imgur.com/GemkLxV.jpg)
-
 ![FR](http://i.imgur.com/4TTM4o6.png) [Convertisseur image en .XPM](http://www.online-utility.org/image_converter.jsp?outputType=XPM)
 
-
+[Numero touche clavier](http://i.imgur.com/GemkLxV.jpg)
 
 # Fract'ol
 ![FR](http://i.imgur.com/4TTM4o6.png) [Tuto dessiner la fractal de Mandelbrot](http://sdz.tdct.org/sdz/dessiner-la-fractale-de-mandelbrot.html)
