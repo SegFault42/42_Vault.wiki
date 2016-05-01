@@ -27,3 +27,5 @@
 ![FR](http://i.imgur.com/4TTM4o6.png) [Nombres complexe explication (dimensions-math.org)](http://www.dimensions-math.org/Dim_CH5.htm)
 
 ![FR](http://i.imgur.com/4TTM4o6.png) [Nombres complexe explication (video)](https://www.youtube.com/watch?v=oUn7jJ0E8tE&index=5&list=PL97CCC2CC4E89C7E5)
+
+![EN](http://i.imgur.com/kpwWPE7.png) [On Smooth Fractal Coloring Techniques (PDF)](http://jussiharkonen.com/files/on_fractal_coloring_techniques%28hi-res%29.pdf)
