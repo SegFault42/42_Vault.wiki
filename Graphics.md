@@ -1,3 +1,12 @@
+#MiniLibX
+[Xlib Manual](https://tronche.com/gui/x/xlib/)
+
+[Manuel MiniLibX (Thomas Tissot Dupont)](http://thomas.tissotdupont.free.fr/MinilibX%20Manual/)
+
+[Numero touche clavier](http://i.imgur.com/GemkLxV.jpg)
+
+
+
 # Fract'ol
 [Tuto dessiner la fractal de Mandelbrot](http://sdz.tdct.org/sdz/dessiner-la-fractale-de-mandelbrot.html)
 
