@@ -7,6 +7,8 @@
 
 [Numero touche clavier](http://i.imgur.com/GemkLxV.jpg)
 
+[Convertisseur image en .XPM](http://www.online-utility.org/image_converter.jsp?outputType=XPM)
+
 
 
 # Fract'ol
