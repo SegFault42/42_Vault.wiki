@@ -9,3 +9,7 @@
 
 [Topic OpenClassroom Mandelbrot](https://openclassrooms.com/forum/sujet/algorithme-fractale-de-mandelbrot-93760)
 
+[Nombres complexe explication (dimensions-math.org)](http://www.dimensions-math.org/Dim_CH5.htm)
+
+[Nombres complexe explication (video)](https://www.youtube.com/watch?v=oUn7jJ0E8tE&index=5&list=PL97CCC2CC4E89C7E5)
+
