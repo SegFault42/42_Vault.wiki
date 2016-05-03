@@ -1,8 +1,9 @@
-![FR](http://i.imgur.com/4TTM4o6.png)[PDF Olivier Crouzet sur l'ensemble des projets graphique](https://web.archive.org/web/20140204084244/http://perso.epitech.eu/~ol/work/raytracer/cours/cours/pdf.html)
+![FR](http://i.imgur.com/4TTM4o6.png) [PDF Olivier Crouzet sur l'ensemble des projets graphique](https://web.archive.org/web/20140204084244/http://perso.epitech.eu/~ol/work/raytracer/cours/cours/pdf.html)
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Lode's Computer Graphics Tutorial](http://lodev.org/cgtutor/)
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Convertisseur image en .XPM](http://www.online-utility.org/image_converter.jsp?outputType=XPM)
+
 
 #MiniLibX
 ![EN](http://i.imgur.com/kpwWPE7.png) [Xlib Manual](https://tronche.com/gui/x/xlib/)
@@ -13,6 +14,9 @@
 
 [Numero touche clavier](http://i.imgur.com/GemkLxV.jpg)
 
+# FDF
+
+![FR](http://i.imgur.com/4TTM4o6.png)[Initiation à l'isométrie]      (http://forums.mediabox.fr/wiki/tutoriaux/flashplatform/jeux/tbg_initiation_a_l_isometrie_2)
 # Fract'ol
 ![FR](http://i.imgur.com/4TTM4o6.png) [Tuto dessiner la fractal de Mandelbrot](http://sdz.tdct.org/sdz/dessiner-la-fractale-de-mandelbrot.html)
 
