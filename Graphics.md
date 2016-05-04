@@ -37,4 +37,4 @@
 ![FR](http://i.imgur.com/4TTM4o6.png) [Introduction Pthread](http://franckh.developpez.com/tutoriels/posix/pthreads/)
 
 
-![EN](http://i.imgur.com/kpwWPE7.png) [XEvent list (PDF)](https://www.opengl.org/discussion_boards/showthread.php/182758-list-for-XEvent-structure-s-type-component)
+![EN](http://i.imgur.com/kpwWPE7.png) [XEvent list](https://www.opengl.org/discussion_boards/showthread.php/182758-list-for-XEvent-structure-s-type-component)
