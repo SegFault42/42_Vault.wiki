@@ -38,3 +38,5 @@
 ![EN](http://i.imgur.com/kpwWPE7.png) [On Smooth Fractal Coloring Techniques (PDF)](http://jussiharkonen.com/files/on_fractal_coloring_techniques%28hi-res%29.pdf)
 
 ![FR](http://i.imgur.com/4TTM4o6.png) [Introduction Pthread](http://franckh.developpez.com/tutoriels/posix/pthreads/)
+
+![EN](http://i.imgur.com/kpwWPE7.png) [Pthread tuto/documentation](https://computing.llnl.gov/tutorials/pthreads/)
