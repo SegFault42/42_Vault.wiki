@@ -40,3 +40,5 @@
 ![FR](http://i.imgur.com/4TTM4o6.png) [Introduction Pthread](http://franckh.developpez.com/tutoriels/posix/pthreads/)
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Pthread tuto/documentation](https://computing.llnl.gov/tutorials/pthreads/)
+
+![EN](http://i.imgur.com/kpwWPE7.png) [Fractal explorer](http://www.app13x.com/index.html)
