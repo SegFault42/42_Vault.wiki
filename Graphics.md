@@ -42,3 +42,7 @@
 ![EN](http://i.imgur.com/kpwWPE7.png) [Pthread tuto/documentation](https://computing.llnl.gov/tutorials/pthreads/)
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Fractal explorer](http://www.app13x.com/index.html)
+
+![EN](http://i.imgur.com/kpwWPE7.png) [Fractal formule](http://www.fractalforums.com/fractal-exteme/fractal-extreme/msg43880/#msg43880)
+
+# Wolf3D
