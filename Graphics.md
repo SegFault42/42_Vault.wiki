@@ -46,3 +46,7 @@
 ![EN](http://i.imgur.com/kpwWPE7.png) [Fractal formule](http://www.fractalforums.com/fractal-exteme/fractal-extreme/msg43880/#msg43880)
 
 # Wolf3D
+
+![EN](http://i.imgur.com/kpwWPE7.png) [Introduction to OpengGL](http://www.glprogramming.com/red/chapter01.html)
+
+![FR](http://i.imgur.com/4TTM4o6.png) [Introduction à OpenGL](https://openclassrooms.com/courses/creez-des-programmes-en-3d-avec-opengl/introduction-a-opengl)
