@@ -52,4 +52,4 @@
 ![FR](http://i.imgur.com/4TTM4o6.png) [Introduction à OpenGL](https://openclassrooms.com/courses/creez-des-programmes-en-3d-avec-opengl/introduction-a-opengl)
 
 
-![FR](http://i.imgur.com/4TTM4o6.png) [Introduction à OpenGL](http://www.gnurou.org/writing/linuxmag/sdl/partie1)
+![FR](http://i.imgur.com/4TTM4o6.png) [Introduction à SDL](http://www.gnurou.org/writing/linuxmag/sdl/partie1)
