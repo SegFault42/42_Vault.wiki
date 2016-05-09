@@ -4,7 +4,7 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Convertisseur image en .XPM](http://www.online-utility.org/image_converter.jsp?outputType=XPM)
 
-
+![FR](http://i.imgur.com/4TTM4o6.png) [Programmation graphique portable en C avec la SDL - Partie 1: les bases](http://anomaly.developpez.com/tutoriel/sdl/partie1/)
 #MiniLibX
 ![EN](http://i.imgur.com/kpwWPE7.png) [Xlib Manual](https://tronche.com/gui/x/xlib/)
 
