@@ -4,6 +4,7 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Convertisseur image en .XPM](http://www.online-utility.org/image_converter.jsp?outputType=XPM)
 
+#SDL
 ![FR](http://i.imgur.com/4TTM4o6.png) [Programmation graphique portable en C avec la SDL - Partie 1: les bases](http://anomaly.developpez.com/tutoriel/sdl/partie1/)
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Initiation a SDL](http://headerphile.com/)
@@ -13,6 +14,8 @@
 ![FR](http://i.imgur.com/4TTM4o6.png) [Introduction à OpenGL](https://openclassrooms.com/courses/creez-des-programmes-en-3d-avec-opengl/introduction-a-opengl)
 
 ![FR](http://i.imgur.com/4TTM4o6.png) [Introduction à SDL](http://www.gnurou.org/writing/linuxmag/sdl/partie1)
+
+![EN](http://i.imgur.com/kpwWPE7.png) [Touche Clavier](https://wiki.libsdl.org/SDLKeycodeLookup)
 #MiniLibX
 ![EN](http://i.imgur.com/kpwWPE7.png) [Xlib Manual](https://tronche.com/gui/x/xlib/)
 
