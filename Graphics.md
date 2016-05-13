@@ -64,3 +64,6 @@
 ![FR](http://i.imgur.com/4TTM4o6.png) [Explication et exemple raycasting](http://zupi.free.fr/PTuto/index.php?ch=all)
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [lodev source code](http://lodev.org/cgtutor/files/quickcg/quickcg.cpp)
+
+![EN](http://i.imgur.com/kpwWPE7.png) [Longue Explication Raycasting](http://permadi.com/1996/05/ray-casting-tutorial-1/)
+
