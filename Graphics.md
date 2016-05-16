@@ -20,6 +20,9 @@
 ![FR](http://i.imgur.com/4TTM4o6.png) [Introduction à SDL](http://www.gnurou.org/writing/linuxmag/sdl/partie1)
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Touche Clavier](https://wiki.libsdl.org/SDLKeycodeLookup)
+
+![FR](http://i.imgur.com/4TTM4o6.png) [Set icon](https://wiki.libsdl.org/SDL_SetWindowIcon)
+
 #MiniLibX
 ![EN](http://i.imgur.com/kpwWPE7.png) [Xlib Manual](https://tronche.com/gui/x/xlib/)
 
