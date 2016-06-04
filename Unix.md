@@ -2,6 +2,9 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Bash color formatting](http://misc.flogisoft.com/bash/tip_colors_and_formatting)
 
+![EN](http://i.imgur.com/kpwWPE7.png) [Termcap Library]
+(https://www.gnu.org/software/termutils/manual/termcap-1.3/html_mono/termcap.html)
+
 ##Makefile
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [makefile header dependencies](http://stackoverflow.com/questions/2394609/makefile-header-dependencies)
