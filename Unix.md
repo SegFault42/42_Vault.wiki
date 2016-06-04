@@ -10,3 +10,9 @@
 ![EN](http://i.imgur.com/kpwWPE7.png) [makefile header dependencies](http://stackoverflow.com/questions/2394609/makefile-header-dependencies)
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Optimization level (O0, O1, O2, O3)](https://gcc.gnu.org/onlinedocs/gnat_ugn/Optimization-Levels.html)
+
+##Git
+
+![EN](http://i.imgur.com/kpwWPE7.png) [Add Remote]
+(https://help.github.com/articles/adding-a-remote/)
+
