@@ -5,3 +5,7 @@
 ![FR](http://i.imgur.com/4TTM4o6.png) [Wikipedia: fonction varaidique](https://fr.wikipedia.org/wiki/Fonction_variadique)
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Wikipedia: stdarg.h](https://en.wikipedia.org/wiki/Stdarg.h)
+
+![EN](http://i.imgur.com/kpwWPE7.png) [Detail fonction printf](http://www.cplusplus.com/reference/cstdio/printf/)
+
+![EN](http://i.imgur.com/kpwWPE7.png) [Documentation IBM fonction printf](https://www.ibm.com/support/knowledgecenter/ssw_ibm_i_72/rtref/printf.htm)
