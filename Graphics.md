@@ -52,6 +52,10 @@
 
 ![FR](http://i.imgur.com/4TTM4o6.png) [Nombres complexe explication (video)](https://www.youtube.com/watch?v=oUn7jJ0E8tE&index=5&list=PL97CCC2CC4E89C7E5)
 
+
+![EN](http://i.imgur.com/kpwWPE7.png) [Fractal recursive](http://natureofcode.com/book/chapter-8-fractals/)
+
+
 ![EN](http://i.imgur.com/kpwWPE7.png) [On Smooth Fractal Coloring Techniques (PDF)](http://jussiharkonen.com/files/on_fractal_coloring_techniques%28hi-res%29.pdf)
 
 ![FR](http://i.imgur.com/4TTM4o6.png) [Introduction Pthread](http://franckh.developpez.com/tutoriels/posix/pthreads/)
@@ -71,4 +75,8 @@
 ![EN](http://i.imgur.com/kpwWPE7.png) [lodev source code](http://lodev.org/cgtutor/files/quickcg/quickcg.cpp)
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Longue Explication Raycasting](http://permadi.com/1996/05/ray-casting-tutorial-1/)
+
+# Autre
+
+![FR](http://i.imgur.com/4TTM4o6.png) [Dessiner un cercle](http://villemin.gerard.free.fr/Wwwgvmm/Logique/IAProgra.htm#cercle)
 
