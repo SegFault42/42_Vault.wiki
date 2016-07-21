@@ -1,5 +1,8 @@
 #ft_printf
 
+![FR](http://i.imgur.com/4TTM4o6.png) [Fonction pour l'unicode](http://thatcadguy.blogspot.fr/2014/06/how-to-print-or-convert-unicode-code.html
+)
+
 ![FR](http://i.imgur.com/4TTM4o6.png) [Explication fonction variadique](https://x0r.fr/blog/31)
 
 ![FR](http://i.imgur.com/4TTM4o6.png) [Wikipedia: fonction variadique](https://fr.wikipedia.org/wiki/Fonction_variadique)
