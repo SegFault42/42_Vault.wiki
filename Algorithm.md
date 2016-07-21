@@ -7,6 +7,9 @@
 ![FR](http://i.imgur.com/4TTM4o6.png) [Fonction pour l'unicode](http://thatcadguy.blogspot.fr/2014/06/how-to-print-or-convert-unicode-code.html
 )
 
+![FR](http://i.imgur.com/4TTM4o6.png) [Fonction pour l'unicode](http://stackoverflow.com/questions/10017328/unicode-stored-in-c-char
+)
+
 ![EN](http://i.imgur.com/kpwWPE7.png) [Wikipedia: stdarg.h](https://en.wikipedia.org/wiki/Stdarg.h)
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Detail fonction printf](http://www.cplusplus.com/reference/cstdio/printf/)
