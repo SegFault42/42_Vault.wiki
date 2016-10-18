@@ -27,6 +27,10 @@
 
 ![FR](http://i.imgur.com/4TTM4o6.png) [Set icon](https://wiki.libsdl.org/SDL_SetWindowIcon)
 
+![EN](http://i.imgur.com/kpwWPE7.png) [FPS Counter](http://www.gamedev.net/topic/143050-sdl-fps-counter/
+)
+
+
 #MiniLibX
 ![EN](http://i.imgur.com/kpwWPE7.png) [Xlib Manual](https://tronche.com/gui/x/xlib/)
 
