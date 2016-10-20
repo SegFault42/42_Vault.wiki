@@ -30,6 +30,8 @@
 ![EN](http://i.imgur.com/kpwWPE7.png) [FPS Counter](http://www.gamedev.net/topic/143050-sdl-fps-counter/
 )
 
+![EN](http://i.imgur.com/kpwWPE7.png) [Taking a screenshot](http://stackoverflow.com/questions/22315980/sdl2-c-taking-a-screenshot)
+
 ![EN](http://i.imgur.com/kpwWPE7.png) [Draw text with SDL_TTF](http://headerphile.blogspot.fr/2014/07/sdl2-part-10-text-rendering.html)
 
 #MiniLibX
