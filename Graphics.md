@@ -1,7 +1,4 @@
-#Raytracing
 
-
-![EN](http://i.imgur.com/kpwWPE7.png) [Introduction raytracing](http://www.3dvf.com/article-392-1-rendu-lancer-rayons-raytracing-.html)
 
 
 ![FR](http://i.imgur.com/4TTM4o6.png) [PDF Olivier Crouzet sur l'ensemble des projets graphique](https://web.archive.org/web/20140204084244/http://perso.epitech.eu/~ol/work/raytracer/cours/cours/pdf.html)
@@ -11,6 +8,11 @@
 ![EN](http://i.imgur.com/kpwWPE7.png) [Convertisseur image en .XPM](http://www.online-utility.org/image_converter.jsp?outputType=XPM)
 
 ![FR](http://i.imgur.com/4TTM4o6.png) [FAQ SDL, GTK, OPENGL](https://openclassrooms.com/forum/sujet/faqs-bibliotheques-tierces-36506#r1404318)
+
+#Raytracing
+
+
+![EN](http://i.imgur.com/kpwWPE7.png) [Introduction raytracing](http://www.3dvf.com/article-392-1-rendu-lancer-rayons-raytracing-.html)
 
 #OpenCL
 ![EN](http://i.imgur.com/kpwWPE7.png) [Explication OpenCL](https://www.fixstars.com/en/opencl/book/OpenCLProgrammingBook/basic-program-flow/)
