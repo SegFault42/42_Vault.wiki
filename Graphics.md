@@ -11,6 +11,8 @@
 
 #Raytracing
 
+![FR](http://i.imgur.com/4TTM4o6.png) [Premier pas raytracer](http://www.massal.net/article/raytrace/page1.html
+)
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Introduction raytracing](http://www.3dvf.com/article-392-1-rendu-lancer-rayons-raytracing-.html)
 
