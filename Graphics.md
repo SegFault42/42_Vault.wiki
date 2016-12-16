@@ -14,6 +14,8 @@
 ![FR](http://i.imgur.com/4TTM4o6.png) [Premier pas raytracer](http://www.massal.net/article/raytrace/page1.html
 )
 
+![FR](http://i.imgur.com/4TTM4o6.png) [Les vecteurs OpenClassRoom](https://openclassrooms.com/courses/les-shaders-en-glsl/les-vecteurs-3)
+
 ![EN](http://i.imgur.com/kpwWPE7.png) [Introduction raytracing](http://www.3dvf.com/article-392-1-rendu-lancer-rayons-raytracing-.html)
 
 #OpenCL
