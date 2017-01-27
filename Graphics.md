@@ -46,6 +46,9 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Draw text with SDL_TTF](http://headerphile.blogspot.fr/2014/07/sdl2-part-10-text-rendering.html)
 
+![EN](http://i.imgur.com/kpwWPE7.png) [Draw text with SDL_TTF (stack overflow)](http://stackoverflow.com/questions/22886500/how-to-render-text-in-sdl2)
+
+
 ![EN](http://i.imgur.com/kpwWPE7.png) [displaying an image with sdl2](http://gigi.nullneuron.net/gigilabs/displaying-an-image-in-an-sdl2-window/)
 
 
