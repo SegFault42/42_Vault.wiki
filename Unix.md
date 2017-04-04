@@ -16,3 +16,8 @@
 ![EN](http://i.imgur.com/kpwWPE7.png) [Add Remote]
 (https://help.github.com/articles/adding-a-remote/)
 
+
+#LS
+
+![EN](http://i.imgur.com/kpwWPE7.png) [How to get major and minor]
+(http://stackoverflow.com/questions/31736476/majorstat-st-rdev-and-minorstat-st-rdev-on-non-device-files)
