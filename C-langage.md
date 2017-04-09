@@ -7,3 +7,6 @@
 
 ![FR](http://i.imgur.com/4TTM4o6.png) [les listes chaînées developpez.com
 ](http://chgi.developpez.com/pile/)
+
+![FR](http://i.imgur.com/4TTM4o6.png) [Alignement en memoire C 
+](https://fr.wikipedia.org/wiki/Alignement_en_m%C3%A9moire)
