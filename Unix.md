@@ -1,23 +1,22 @@
-##Shell
+## Shell
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Bash color formatting](http://misc.flogisoft.com/bash/tip_colors_and_formatting)
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Termcap Library]
 (https://www.gnu.org/software/termutils/manual/termcap-1.3/html_mono/termcap.html)
 
-##Makefile
+## Makefile
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [makefile header dependencies](http://stackoverflow.com/questions/2394609/makefile-header-dependencies)
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Optimization level (O0, O1, O2, O3)](https://gcc.gnu.org/onlinedocs/gnat_ugn/Optimization-Levels.html)
 
-##Git
+## Git
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Add Remote]
 (https://help.github.com/articles/adding-a-remote/)
 
-
-#LS
+# LS
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [How to get major and minor]
 (http://stackoverflow.com/questions/31736476/majorstat-st-rdev-and-minorstat-st-rdev-on-non-device-files)
