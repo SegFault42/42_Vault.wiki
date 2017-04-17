@@ -1,9 +1,9 @@
 
-#OpenGL
+### OpenGL
+
 ![EN](http://i.imgur.com/kpwWPE7.png) [OpenGLBook.com](http://openglbook.com/chapter-0-preface-what-is-opengl.html)
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [learn OpenGL](https://learnopengl.com/)
-
 
 ![FR](http://i.imgur.com/4TTM4o6.png) [shader glsl](https://openclassrooms.com/courses/les-shaders-en-glsl/introduction-au-glsl)
 
