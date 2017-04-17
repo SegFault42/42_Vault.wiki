@@ -1,11 +1,4 @@
 
-# OpenGL
-
-![EN](http://i.imgur.com/kpwWPE7.png) [OpenGLBook.com](http://openglbook.com/chapter-0-preface-what-is-opengl.html)
-
-![EN](http://i.imgur.com/kpwWPE7.png) [learn OpenGL](https://learnopengl.com/)
-
-![FR](http://i.imgur.com/4TTM4o6.png) [shader glsl](https://openclassrooms.com/courses/les-shaders-en-glsl/introduction-au-glsl)
 
 ![FR](http://i.imgur.com/4TTM4o6.png) [PDF Olivier Crouzet sur l'ensemble des projets graphique](https://web.archive.org/web/20140204084244/http://perso.epitech.eu/~ol/work/raytracer/cours/cours/pdf.html)
 
@@ -14,6 +7,15 @@
 ![EN](http://i.imgur.com/kpwWPE7.png) [Convertisseur image en .XPM](http://www.online-utility.org/image_converter.jsp?outputType=XPM)
 
 ![FR](http://i.imgur.com/4TTM4o6.png) [FAQ SDL, GTK, OPENGL](https://openclassrooms.com/forum/sujet/faqs-bibliotheques-tierces-36506#r1404318)
+
+# OpenGL
+
+![EN](http://i.imgur.com/kpwWPE7.png) [OpenGLBook.com](http://openglbook.com/chapter-0-preface-what-is-opengl.html)
+
+![EN](http://i.imgur.com/kpwWPE7.png) [learn OpenGL](https://learnopengl.com/)
+
+![FR](http://i.imgur.com/4TTM4o6.png) [shader glsl](https://openclassrooms.com/courses/les-shaders-en-glsl/introduction-au-glsl)
+
 
 # Raytracing
 
