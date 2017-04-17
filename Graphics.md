@@ -1,5 +1,5 @@
 
-### OpenGL
+# OpenGL
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [OpenGLBook.com](http://openglbook.com/chapter-0-preface-what-is-opengl.html)
 
@@ -15,7 +15,7 @@
 
 ![FR](http://i.imgur.com/4TTM4o6.png) [FAQ SDL, GTK, OPENGL](https://openclassrooms.com/forum/sujet/faqs-bibliotheques-tierces-36506#r1404318)
 
-#Raytracing
+# Raytracing
 
 ![FR](http://i.imgur.com/4TTM4o6.png) [Premier pas raytracer](http://www.massal.net/article/raytrace/page1.html
 )
@@ -24,11 +24,13 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Introduction raytracing](http://www.3dvf.com/article-392-1-rendu-lancer-rayons-raytracing-.html)
 
-#OpenCL
+# OpenCL
+
 ![EN](http://i.imgur.com/kpwWPE7.png) [Explication OpenCL](https://www.fixstars.com/en/opencl/book/OpenCLProgrammingBook/basic-program-flow/)
 
 
-#SDL
+# SDL
+
 ![FR](http://i.imgur.com/4TTM4o6.png) [Programmation graphique portable en C avec la SDL - Partie 1: les bases](http://anomaly.developpez.com/tutoriel/sdl/partie1/)
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Initiation a SDL](http://headerphile.com/)
@@ -58,7 +60,8 @@
 ![EN](http://i.imgur.com/kpwWPE7.png) [displaying an image with sdl2](http://gigi.nullneuron.net/gigilabs/displaying-an-image-in-an-sdl2-window/)
 
 
-#MiniLibX
+# MiniLibX
+
 ![EN](http://i.imgur.com/kpwWPE7.png) [Xlib Manual](https://tronche.com/gui/x/xlib/)
 
 ![FR](http://i.imgur.com/4TTM4o6.png) [Manuel MiniLibX (Thomas Tissot Dupont)](http://thomas.tissotdupont.free.fr/MinilibX%20Manual/)
@@ -73,6 +76,7 @@
 
 ![FR](http://i.imgur.com/4TTM4o6.png)[Initiation à l'isométrie]      (http://forums.mediabox.fr/wiki/tutoriaux/flashplatform/jeux/tbg_initiation_a_l_isometrie_2)
 # Fract'ol
+
 ![FR](http://i.imgur.com/4TTM4o6.png) [Tuto dessiner la fractal de Mandelbrot](http://sdz.tdct.org/sdz/dessiner-la-fractale-de-mandelbrot.html)
 
 ![FR](http://i.imgur.com/4TTM4o6.png) [TP zoom sur les fractales](https://deptinfo-ensip.univ-poitiers.fr/FILES/TPS/FRACTALES/zoom.php)
