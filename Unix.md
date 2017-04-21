@@ -1,3 +1,8 @@
+## Malloc
+
+![EN](http://i.imgur.com/kpwWPE7.png) [Malloc epita documentation](http://www.inf.udec.cl/~leo/Malloc_tutorial.pdf)
+
+
 ## Shell
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Bash color formatting](http://misc.flogisoft.com/bash/tip_colors_and_formatting)
