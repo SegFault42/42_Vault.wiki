@@ -1,3 +1,7 @@
+## Ft_script
+
+![EN](http://i.imgur.com/kpwWPE7.png) [read write tty](http://stackoverflow.com/questions/18108932/linux-c-serial-port-reading-writing)
+
 ## Malloc
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Malloc epita documentation](http://www.inf.udec.cl/~leo/Malloc_tutorial.pdf)
