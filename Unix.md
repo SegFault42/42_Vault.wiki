@@ -2,6 +2,9 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [read write tty](http://stackoverflow.com/questions/18108932/linux-c-serial-port-reading-writing)
 
+![EN](http://i.imgur.com/kpwWPE7.png) [pseudo terminal](https://fr.wikipedia.org/wiki/Pseudo_terminal)
+
+
 ## Malloc
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Malloc epita documentation](http://www.inf.udec.cl/~leo/Malloc_tutorial.pdf)
