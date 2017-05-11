@@ -10,3 +10,6 @@
 
 ![FR](http://i.imgur.com/4TTM4o6.png) [Alignement en memoire C 
 ](https://fr.wikipedia.org/wiki/Alignement_en_m%C3%A9moire)
+
+![FR](http://i.imgur.com/4TTM4o6.png) [The Lost Art of C Structure Packing]
+(http://www.catb.org/esr/structure-packing/)
