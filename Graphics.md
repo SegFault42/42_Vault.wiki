@@ -26,7 +26,7 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Introduction raytracing](http://www.3dvf.com/article-392-1-rendu-lancer-rayons-raytracing-.html)
 
-![EN](http://i.imgur.com/kpwWPE7.png) [Introduction raytracing](https://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-ray-tracing/how-does-it-work)
+![EN](http://i.imgur.com/kpwWPE7.png) [Introduction to Ray Tracing: a Simple Method for Creating 3D Images](https://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-ray-tracing/how-does-it-work)
 
 
 # OpenCL
