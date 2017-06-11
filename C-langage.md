@@ -12,3 +12,5 @@
 ](https://fr.wikipedia.org/wiki/Alignement_en_m%C3%A9moire)
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [The Lost Art of C Structure Packing](http://www.catb.org/esr/structure-packing/)
+
+![EN](http://i.imgur.com/kpwWPE7.png) [The Lost Art of C Structure Packing](http://www.learn-c.org/en/Linked_lists)
