@@ -14,3 +14,5 @@
 ![EN](http://i.imgur.com/kpwWPE7.png) [The Lost Art of C Structure Packing](http://www.catb.org/esr/structure-packing/)
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Linked lists (learnc.org)](http://www.learn-c.org/en/Linked_lists)
+
+![EN](http://i.imgur.com/kpwWPE7.png) [MMAP](https://www.gnu.org/software/libc/manual/html_node/Memory_002dmapped-I_002fO.html)
