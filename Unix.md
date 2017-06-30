@@ -2,6 +2,7 @@
 
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [parsing mach-o file](https://lowlevelbits.org/parsing-mach-o-files/)
+
 ![EN](http://i.imgur.com/kpwWPE7.png) [Playing with Mach-O and DYLD](https://lse.epita.fr/data/lt/2017-03-14/lt-2017-03-14-Stanislas_Lejay-Playing_with_machos_and_dyld.pdf)
 
 
