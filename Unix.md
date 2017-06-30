@@ -30,18 +30,14 @@
 
 ## Git
 
-![EN](http://i.imgur.com/kpwWPE7.png) [Add Remote]
-(https://help.github.com/articles/adding-a-remote/)
+![EN](http://i.imgur.com/kpwWPE7.png) [Add Remote](https://help.github.com/articles/adding-a-remote/)
 
 # LS
 
-![EN](http://i.imgur.com/kpwWPE7.png) [How to get major and minor]
-(http://stackoverflow.com/questions/31736476/majorstat-st-rdev-and-minorstat-st-rdev-on-non-device-files)
+![EN](http://i.imgur.com/kpwWPE7.png) [How to get major and minor](http://stackoverflow.com/questions/31736476/majorstat-st-rdev-and-minorstat-st-rdev-on-non-device-files)
 
 # Minishell
 
-![EN](http://i.imgur.com/kpwWPE7.png) [Fork and execve]
-(http://stackoverflow.com/questions/19099663/how-to-correctly-use-fork-exec-wait)
+![EN](http://i.imgur.com/kpwWPE7.png) [Fork and execve](http://stackoverflow.com/questions/19099663/how-to-correctly-use-fork-exec-wait)
 
-![EN](http://i.imgur.com/kpwWPE7.png) [Solved: Bad adress with execve]
-(http://stackoverflow.com/questions/41364112/execve-is-giving-bad-address)
+![EN](http://i.imgur.com/kpwWPE7.png) [Solved: Bad adress with execve](http://stackoverflow.com/questions/41364112/execve-is-giving-bad-address)
