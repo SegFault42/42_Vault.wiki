@@ -1,7 +1,7 @@
 ## Nm_otool
 
 
-![EN](http://i.imgur.com/kpwWPE7.png) [parsing mach-o file]https://lowlevelbits.org/parsing-mach-o-files/)
+![EN](http://i.imgur.com/kpwWPE7.png) [parsing mach-o file](https://lowlevelbits.org/parsing-mach-o-files/)
 
 ## Ft_script
 
