@@ -1,3 +1,8 @@
+## Nm_otool
+
+
+![EN](http://i.imgur.com/kpwWPE7.png) [parsing mach-o file]https://lowlevelbits.org/parsing-mach-o-files/)
+
 ## Ft_script
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [read write tty](http://stackoverflow.com/questions/18108932/linux-c-serial-port-reading-writing)
