@@ -5,8 +5,9 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Playing with Mach-O and DYLD](https://lse.epita.fr/data/lt/2017-03-14/lt-2017-03-14-Stanislas_Lejay-Playing_with_machos_and_dyld.pdf)
 
-
 ![EN](http://i.imgur.com/kpwWPE7.png) [mach-o binarie](http://www.m4b.io/reverse/engineering/mach/binaries/2015/03/29/mach-binaries.html)
+
+![EN](http://i.imgur.com/kpwWPE7.png) [playing-with-mach-os-and-dyld](https://blog.lse.epita.fr/articles/82-playing-with-mach-os-and-dyld.html)
 
 
 ## Ft_script
