@@ -9,6 +9,8 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [playing-with-mach-os-and-dyld](https://blog.lse.epita.fr/articles/82-playing-with-mach-os-and-dyld.html)
 
+![EN](http://i.imgur.com/kpwWPE7.png) [DYLD detailled](http://www.newosxbook.com/articles/DYLD.html)
+
 
 ## Ft_script
 
