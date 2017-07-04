@@ -11,7 +11,7 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [DYLD detailled](http://www.newosxbook.com/articles/DYLD.html)
 
-![EN](http://i.imgur.com/kpwWPE7.png) [magic number liste]https://fr.wikipedia.org/wiki/Nombre_magique_(programmation))
+![EN](http://i.imgur.com/kpwWPE7.png) [magic number liste](https://fr.wikipedia.org/wiki/Nombre_magique_(programmation))
 
 
 
