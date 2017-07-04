@@ -11,7 +11,9 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [DYLD detailled](http://www.newosxbook.com/articles/DYLD.html)
 
-![EN](http://i.imgur.com/kpwWPE7.png) [mach-o格式分析](https://turingh.github.io/2016/03/07/mach-o%E6%96%87%E4%BB%B6%E6%A0%BC%E5%BC%8F%E5%88%86%E6%9E%90/#2-4_Headers%E5%B0%8F%E7%BB%93)
+![EN](http://i.imgur.com/kpwWPE7.png) [magic number liste]https://fr.wikipedia.org/wiki/Nombre_magique_(programmation))
+
+
 
 ## Ft_script
 
