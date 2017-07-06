@@ -13,6 +13,7 @@
 
 ![FR](http://i.imgur.com/4TTM4o6.png) [magic number liste](https://fr.wikipedia.org/wiki/Nombre_magique_(programmation))
 
+![EN](http://i.imgur.com/kpwWPE7.png) [Convert little to big endian](https://stackoverflow.com/questions/19275955/convert-little-endian-to-big-endian)
 
 
 ## Ft_script
