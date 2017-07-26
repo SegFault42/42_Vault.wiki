@@ -1,5 +1,7 @@
 ## Nm_otool
 
+![EN](http://i.imgur.com/kpwWPE7.png) [pdf machOruntime](http://math-atlas.sourceforge.net/devel/assembly/////MachORuntime.pdf)
+
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [parsing mach-o file](https://lowlevelbits.org/parsing-mach-o-files/)
 
