@@ -1,3 +1,13 @@
+## Libft_asm
+
+![FR](http://i.imgur.com/4TTM4o6.png) [pdf instruction registre etc ...](http://www.lacl.fr/tan/asm)
+
+![FR](http://i.imgur.com/4TTM4o6.png) [developpez.com asm](https://asm.developpez.com/intro/#LV)
+
+![EN](http://i.imgur.com/kpwWPE7.png) [Writing 64 Bit Assembly on Mac OS X](http://www.idryman.org/blog/2014/12/02/writing-64-bit-assembly-on-mac-os-x/)
+
+![EN](http://i.imgur.com/kpwWPE7.png) [Making system calls from Assembly in Mac OS X](https://filippo.io/making-system-calls-from-assembly-in-mac-os-x/)
+
 ## Nm_otool
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [pdf machOruntime](http://math-atlas.sourceforge.net/devel/assembly/////MachORuntime.pdf)
