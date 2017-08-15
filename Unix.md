@@ -8,6 +8,10 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Making system calls from Assembly in Mac OS X](https://filippo.io/making-system-calls-from-assembly-in-mac-os-x/)
 
+
+![EN](http://i.imgur.com/kpwWPE7.png) [The 64 bit x86 C Calling Convention](https://aaronbloomfield.github.io/pdr/book/x86-64bit-ccc-chapter.pdf)
+
+
 ## Nm_otool
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [pdf machOruntime](http://math-atlas.sourceforge.net/devel/assembly/////MachORuntime.pdf)
