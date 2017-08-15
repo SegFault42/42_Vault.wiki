@@ -12,6 +12,8 @@
 
 ![FR](http://i.imgur.com/4TTM4o6.png) [L'assembleur](http://deamonftp.free.fr/deamoncrack/Pages/cours-asm.htm)
 
+![EN](http://i.imgur.com/kpwWPE7.png) [Assembly playlist tutorial](https://www.youtube.com/watch?v=VQAKkuLL31g&list=PLetF-YjXm-sCH6FrTz4AQhfH6INDQvQSn)
+
 
 ## Nm_otool
 
