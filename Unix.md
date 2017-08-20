@@ -18,6 +18,8 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [String instructions](https://www.csc.depauw.edu/~bhoward/asmtut/asmtut7.html)
 
+![EN](http://i.imgur.com/kpwWPE7.png) [repne scasb](https://reverseengineering.stackexchange.com/questions/2774/what-does-the-assembly-instruction-repne-scas-byte-ptr-esedi)
+
 
 ## Nm_otool
 
