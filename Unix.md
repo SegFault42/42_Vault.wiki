@@ -12,9 +12,11 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [The 64 bit x86 C Calling Convention](https://aaronbloomfield.github.io/pdr/book/x86-64bit-ccc-chapter.pdf)
 
-![FR](http://i.imgur.com/4TTM4o6.png) [L'assembleur](http://deamonftp.free.fr/deamoncrack/Pages/cours-asm.htm)
+![FR](http://i.imgur.com/4TTM4o6.png) [L'assembleur](http://deamoionsnftp.free.fr/deamoncrack/Pages/cours-asm.htm)
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Assembly playlist tutorial](https://www.youtube.com/watch?v=VQAKkuLL31g&list=PLetF-YjXm-sCH6FrTz4AQhfH6INDQvQSn)
+
+![EN](http://i.imgur.com/kpwWPE7.png) [String instructions](https://www.csc.depauw.edu/~bhoward/asmtut/asmtut7.html)
 
 
 ## Nm_otool
