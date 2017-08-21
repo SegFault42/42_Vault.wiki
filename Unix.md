@@ -21,6 +21,9 @@
 ![EN](http://i.imgur.com/kpwWPE7.png) [repne scasb](https://reverseengineering.stackexchange.com/questions/2774/what-does-the-assembly-instruction-repne-scas-byte-ptr-esedi)
 
 
+![EN](http://i.imgur.com/kpwWPE7.png) [X86-64 Architecture Guide](http://6.035.scripts.mit.edu/sp16/x86-64-architecture-guide.html)
+
+
 ## Nm_otool
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [pdf machOruntime](http://math-atlas.sourceforge.net/devel/assembly/////MachORuntime.pdf)
