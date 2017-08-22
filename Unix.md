@@ -24,6 +24,10 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [REP/REPE/REPZ/REPNE /REPNZ--Repeat String Operation Prefix](http://www.nacad.ufrj.br/online/intel/vtune/users_guide/mergedProjects/analyzer_ec/mergedProjects/reference_olh/mergedProjects/instructions/instruct32_hh/vc276.htm))
 
+![EN](http://i.imgur.com/kpwWPE7.png) [Say hello to x86_64 Assembly](https://0xax.github.io/archive/)
+
+https://0xax.github.io/archive/
+
 ## Nm_otool
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [pdf machOruntime](http://math-atlas.sourceforge.net/devel/assembly/////MachORuntime.pdf)
