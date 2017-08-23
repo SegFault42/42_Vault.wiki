@@ -26,6 +26,9 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Say hello to x86_64 Assembly](https://0xax.github.io/archive/)
 
+![EN](http://i.imgur.com/kpwWPE7.png) [memory reservation (see example)](https://www.tutorialspoint.com/assembly_programming/assembly_system_calls.htm)
+
+
 
 ## Nm_otool
 
