@@ -29,6 +29,8 @@
 ![EN](http://i.imgur.com/kpwWPE7.png) [memory reservation (see example)](https://www.tutorialspoint.com/assembly_programming/assembly_system_calls.htm)
 
 
+![EN](http://i.imgur.com/kpwWPE7.png) [Calling Convention](http://www.cs.virginia.edu/~evans/cs216/guides/x86.html#calling)
+
 
 ## Nm_otool
 
