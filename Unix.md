@@ -31,6 +31,8 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Calling Convention](http://www.cs.virginia.edu/~evans/cs216/guides/x86.html#calling)
 
+![EN](http://i.imgur.com/kpwWPE7.png) [Os X syscall list](https://sigsegv.pl/osx-bsd-syscalls/)
+
 
 ## Nm_otool
 
