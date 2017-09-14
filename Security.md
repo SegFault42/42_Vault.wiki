@@ -6,4 +6,6 @@
 
 ![FR](http://i.imgur.com/4TTM4o6.png) [Mes premiers buffers oveflow](http://shoxx-website.com/2014/02/mes-premiers-buffers-overflows-partie-1.html)
 
+![FR](http://i.imgur.com/4TTM4o6.png) [buffer overflow gdb part1](https://www.0x0ff.info/2015/buffer-overflow-gdb-part1/)
+
 
