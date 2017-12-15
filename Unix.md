@@ -1,3 +1,7 @@
+## Durex
+
+![EN](http://i.imgur.com/kpwWPE7.png) [Hiding Linux Processes For Fun And Profit ](https://sysdig.com/blog/hiding-linux-processes-for-fun-and-profit/)
+
 ## Matt_daemon
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [List of all linux signal](https://unix.stackexchange.com/questions/155829/why-does-kill-l-not-list-signal-numbers-of-32-and-33)
