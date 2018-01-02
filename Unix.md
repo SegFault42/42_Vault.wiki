@@ -1,3 +1,9 @@
+## Woody
+
+![EN](http://i.imgur.com/kpwWPE7.png) [Elf format pdf](http://www.skyfree.org/linux/references/ELF_Format.pdf)
+
+![EN](http://i.imgur.com/kpwWPE7.png) [Inside Binary Linux Executable](http://cmdlinelinux.blogspot.fr/2016/01/inside-linux-binay-executable.html)
+
 ## Durex
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Hiding Linux Processes For Fun And Profit ](https://sysdig.com/blog/hiding-linux-processes-for-fun-and-profit/)
