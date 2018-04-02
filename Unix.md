@@ -1,6 +1,6 @@
 ## Strace
 
-![EN](http://i.imgur.com/kpwWPE7.png) [https://blog.packagecloud.io/eng/2016/02/29/how-does-strace-work/]
+![EN](http://i.imgur.com/kpwWPE7.png) [How does strace work?](https://blog.packagecloud.io/eng/2016/02/29/how-does-strace-work/)
 
 ## Woody
 
