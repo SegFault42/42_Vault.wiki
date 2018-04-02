@@ -1,3 +1,7 @@
+## Strace
+
+![EN](http://i.imgur.com/kpwWPE7.png) [https://blog.packagecloud.io/eng/2016/02/29/how-does-strace-work/]
+
 ## Woody
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Elf format pdf](http://www.skyfree.org/linux/references/ELF_Format.pdf)
