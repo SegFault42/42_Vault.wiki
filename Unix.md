@@ -2,6 +2,12 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [How does strace work?](https://blog.packagecloud.io/eng/2016/02/29/how-does-strace-work/)
 
+![EN](http://i.imgur.com/kpwWPE7.png) [Notes for playing with ptrace](https://theantway.com/2013/01/notes-for-playing-with-ptrace-on-64-bits-ubuntu-12-10/)
+
+![EN](http://i.imgur.com/kpwWPE7.png) [Linux syscall table](https://filippo.io/linux-syscall-table/)
+
+![EN](http://i.imgur.com/kpwWPE7.png) [Playing with ptrace](http://www.linuxjournal.com/node/6100/print)
+
 ## Woody
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Elf format pdf](http://www.skyfree.org/linux/references/ELF_Format.pdf)
