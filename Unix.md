@@ -8,6 +8,8 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Playing with ptrace](http://www.linuxjournal.com/node/6100/print)
 
+![EN](http://i.imgur.com/kpwWPE7.png) [Linux syscall table] (http://blog.rchapman.org/posts)/Linux_System_Call_Table_for_x86_64/
+
 ## Woody
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Elf format pdf](http://www.skyfree.org/linux/references/ELF_Format.pdf)
