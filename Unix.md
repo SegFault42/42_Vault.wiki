@@ -12,6 +12,10 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Playing with ptrace (slide)](http://repository.root-me.org/Reverse%20Engineering/x86/Unix/FR%20-%20SSTIC%2006%20-%20Playing%20with%20ptrace.pdf)
 
+![EN](http://i.imgur.com/kpwWPE7.png) [Extracting syscall name and arguments (stack overflow)](https://stackoverflow.com/questions/33431994/extracting-system-call-name-and-arguments-using-ptrace)
+
+
+
 ## Woody
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Elf format pdf](http://www.skyfree.org/linux/references/ELF_Format.pdf)
