@@ -10,6 +10,8 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Linux syscall table](http://blog.rchapman.org/posts/Linux_System_Call_Table_for_x86_64/)
 
+![EN](http://i.imgur.com/kpwWPE7.png) [Playing with ptrace (slide)](http://repository.root-me.org/Reverse%20Engineering/x86/Unix/FR%20-%20SSTIC%2006%20-%20Playing%20with%20ptrace.pdf)
+
 ## Woody
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Elf format pdf](http://www.skyfree.org/linux/references/ELF_Format.pdf)
