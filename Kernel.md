@@ -1,2 +1,12 @@
 
 ![FR](http://i.imgur.com/4TTM4o6.png) [Ecriture de driver sous Linux grâce au Langage C](https://broux.developpez.com/articles/c/driver-c-linux/)
+
+http://www.reactivated.net/writing_udev_rules.html#syntax
+
+https://stackoverflow.com/questions/28369300/how-to-load-a-module-not-a-driver-when-a-usb-device-is-plugged-in
+
+https://stackoverflow.com/questions/22901282/hard-time-in-understanding-module-device-tableusb-id-table-usage
+
+https://stackoverflow.com/questions/22777644/detect-the-presence-of-a-device-when-its-hot-plugged-in-linux/22777951#22777951
+
+https://www.kernel.org/doc/htmldocs/writing_usb_driver/basics.html
