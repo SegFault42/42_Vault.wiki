@@ -10,3 +10,7 @@ https://stackoverflow.com/questions/22901282/hard-time-in-understanding-module-d
 https://stackoverflow.com/questions/22777644/detect-the-presence-of-a-device-when-its-hot-plugged-in-linux/22777951#22777951
 
 https://www.kernel.org/doc/htmldocs/writing_usb_driver/basics.html
+
+Ex04 : 
+
+rmmod : https://unix.stackexchange.com/questions/178341/udev-rule-action-add-is-working-but-action-remove-isnt-workig
