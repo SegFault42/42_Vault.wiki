@@ -14,3 +14,8 @@ https://www.kernel.org/doc/htmldocs/writing_usb_driver/basics.html
 Ex04 : 
 
 rmmod : https://unix.stackexchange.com/questions/178341/udev-rule-action-add-is-working-but-action-remove-isnt-workig
+
+Ex05 : 
+https://appusajeev.wordpress.com/2011/06/18/writing-a-linux-character-device-driver/
+https://www.linuxjournal.com/article/2920?page=0,1
+https://www.tldp.org/LDP/lkmpg/2.4/html/c577.htm
