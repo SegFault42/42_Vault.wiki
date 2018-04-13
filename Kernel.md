@@ -1,6 +1,9 @@
 
 ![FR](http://i.imgur.com/4TTM4o6.png) [Ecriture de driver sous Linux grâce au Langage C](https://broux.developpez.com/articles/c/driver-c-linux/)
 
+![EN](http://i.imgur.com/kpwWPE7.png) [writing-a-linux-kernel-module-part-1-introduction](http://derekmolloy.ie/writing-a-linux-kernel-module-part-1-introduction/)
+
+
 http://www.reactivated.net/writing_udev_rules.html#syntax
 
 https://stackoverflow.com/questions/28369300/how-to-load-a-module-not-a-driver-when-a-usb-device-is-plugged-in
