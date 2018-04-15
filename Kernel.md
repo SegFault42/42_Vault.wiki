@@ -24,3 +24,4 @@ https://www.linuxjournal.com/article/2920?page=0,1
 https://www.tldp.org/LDP/lkmpg/2.4/html/c577.htm
 https://www.ibm.com/developerworks/library/l-kernel-memory-access/
 http://www.cs.columbia.edu/~sedwards/classes/2014/4840/device-drivers.pdf
+https://www.youtube.com/watch?v=UdeGTRvPjK4
