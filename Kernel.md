@@ -25,3 +25,7 @@ https://www.tldp.org/LDP/lkmpg/2.4/html/c577.htm
 https://www.ibm.com/developerworks/library/l-kernel-memory-access/
 http://www.cs.columbia.edu/~sedwards/classes/2014/4840/device-drivers.pdf
 https://www.youtube.com/watch?v=UdeGTRvPjK4
+
+Ex09 :
+
+https://www.linux.com/learn/kernel-newbie-corner-kernel-debugging-using-proc-sequence-files-part-1
