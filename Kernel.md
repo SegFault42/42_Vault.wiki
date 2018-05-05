@@ -1,3 +1,5 @@
+## Little penguin
+
 ![FR](http://i.imgur.com/4TTM4o6.png) [Ecriture de driver sous Linux grâce au Langage C](https://broux.developpez.com/articles/c/driver-c-linux/)
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Writing-a-linux-kernel-module-part-1-introduction](http://derekmolloy.ie/writing-a-linux-kernel-module-part-1-introduction/)
@@ -27,3 +29,11 @@ https://www.youtube.com/watch?v=UdeGTRvPjK4
 Ex09 :
 
 https://www.linux.com/learn/kernel-newbie-corner-kernel-debugging-using-proc-sequence-files-part-1
+
+https://stackoverflow.com/questions/46591203/get-all-mount-points-in-kernel-module
+
+https://stackoverflow.com/questions/17216856/how-to-get-full-pathname-from-struct-dentry-in-linux-kernel
+
+https://lwn.net/Articles/22355/
+
+https://www.tldp.org/LDP/lkmpg/2.6/html/lkmpg.html#AEN708
