@@ -18,6 +18,8 @@ Ex04 :
 
 ![EN](http://i.imgur.com/kpwWPE7.png)[Usb driver kernel.org](https://www.kernel.org/doc/htmldocs/writing_usb_driver/basics.html)
 
+![EN](http://i.imgur.com/kpwWPE7.png)[udevadm to get vendor id](https://unix.stackexchange.com/questions/45791/understand-output-of-udevadm-info-a-n-dev-sdb)
+
 Ex05 : 
 https://appusajeev.wordpress.com/2011/06/18/writing-a-linux-character-device-driver/
 https://www.linuxjournal.com/article/2920?page=0,1
