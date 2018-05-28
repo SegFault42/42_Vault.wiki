@@ -14,6 +14,10 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [Extracting syscall name and arguments (stack overflow)](https://stackoverflow.com/questions/33431994/extracting-system-call-name-and-arguments-using-ptrace)
 
+![EN](http://i.imgur.com/kpwWPE7.png) [print register as string (stack overflow)](https://stackoverflow.com/questions/10385784/how-to-get-a-char-with-ptrace)
+
+
+
 
 
 ## Woody
