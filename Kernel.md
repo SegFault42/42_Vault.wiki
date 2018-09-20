@@ -2,7 +2,7 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [key logger kernel space](https://www.gadgetweb.de/programming/39-how-to-building-your-own-kernel-space-keylogger.html)
 
-![EN](http://i.imgur.com/kpwWPE7.png) [debugging-linux-kernel-with-debugfs] (https://opensourceforu.com/2010/10/debugging-linux-kernel-with-debugfs/)
+![EN](http://i.imgur.com/kpwWPE7.png) [debugging-linux-kernel-with-debugfs](https://opensourceforu.com/2010/10/debugging-linux-kernel-with-debugfs/)
 
 
 
