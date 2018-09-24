@@ -4,6 +4,8 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [debugging-linux-kernel-with-debugfs](https://opensourceforu.com/2010/10/debugging-linux-kernel-with-debugfs/)
 
+![EN](http://i.imgur.com/kpwWPE7.png) [mutex in linux module](https://embetronicx.com/tutorials/linux/device-drivers/linux-device-driver-tutorial-mutex-in-linux-kernel/)
+
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [lock misc device](https://www.cs.usfca.edu/~cruse/cs635/newstash.c)
 
