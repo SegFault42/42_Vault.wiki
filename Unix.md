@@ -28,6 +28,9 @@
 
 ![EN](http://i.imgur.com/kpwWPE7.png) [ELF header explaination](http://www.sco.com/developers/gabi/latest/ch4.eheader.html#elfid)
 
+🇷🇺 [Рецепты для ELFов](https://habr.com/ru/company/inforion/blog/460247/)
+               
+
 
 ## Durex
 
